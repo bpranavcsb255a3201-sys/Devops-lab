@@ -1,0 +1,169 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Event Registration Form</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #141E30, #243B55);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 15px;
+        }
+
+        .form {
+            background: linear-gradient(145deg, #ffffff, #f3eaff);
+            padding: 22px;
+            width: 300px;
+            border-radius: 18px;
+            box-shadow: 0 10px 35px rgba(0,0,0,0.4);
+            border: 2px solid #D8B4FE;
+        }
+
+        /* Logo Design */
+        .logo {
+            width: 65px;
+            height: 65px;
+            background: linear-gradient(135deg, #8E2DE2, #4A00E0);
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 0 auto 10px;
+            font-size: 32px;
+            box-shadow: 0 5px 15px rgba(142,45,226,0.4);
+        }
+
+        h2 {
+            text-align: center;
+            color: #6A1B9A;
+            font-size: 22px;
+            margin: 8px 0;
+        }
+
+        .subtitle {
+            color:#6666;
+            text-align: center;
+            font-size: 12px;
+            margin-bottom: 20px;
+        }
+
+        label {
+            font-weight: bold;
+            color: #45205F;
+            font-size: 13px;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 9px;
+            margin: 5px 0 12px;
+            border: 1px solid #C4A1E8;
+            border-radius: 7px;
+            box-sizing: border-box;
+            background: white;
+            font-size: 12px;
+        }
+
+        input:focus, select:focus, textarea:focus {
+            outline: none;
+            border-color: #8E44AD;
+            box-shadow: 0 0 7px rgba(142,68,173,0.3);
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            background: linear-gradient(135deg, #8E2DE2, #4A00E0);
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 15px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+            box-shadow: 0 5px 15px rgba(74,0,224,0.3);
+        }
+
+        button:hover {
+            background: linear-gradient(135deg, #4A00E0, #8E2DE2);
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(74,0,224,0.4);
+        }
+
+        .footer {
+            text-align: center;
+            color: #777;
+            font-size: 11px;
+            margin-top: 15px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="form">
+
+        <!-- Event Logo -->
+        <div class="logo">
+            🎉
+        </div>
+
+        <h2>Event Registration</h2>
+
+        <p class="subtitle">
+            Register Now and Join the Celebration!
+        </p>
+
+        <form>
+
+            <label>Full Name</label>
+            <input type="text" placeholder="Enter your name" required>
+
+            <label>Email Address</label>
+            <input type="email" placeholder="Enter your email" required>
+
+            <label>Phone Number</label>
+            <input type="tel" placeholder="Enter phone number"
+                   pattern="[0-9]{10}" required>
+
+            <label>Event Name</label>
+            <select required>
+                <option value="">Select Event</option>
+                <option>Technical Workshop</option>
+                <option>Music Festival</option>
+                <option>Dance Competition</option>
+                <option>Sports Event</option>
+            </select>
+
+            <label>Event Date</label>
+            <input type="date" required>
+
+            <label>Number of Participants</label>
+            <input type="number" min="1"
+                   placeholder="Enter number" required>
+
+            <label>Message</label>
+            <textarea rows="2"
+                      placeholder="Any message..."></textarea>
+
+            <button type="submit">
+                Register Now ✨
+            </button>
+
+        </form>
+
+        <div class="footer">
+            © 2026 Event Registration
+        </div>
+
+    </div>
+
+</body>
+</html>
